@@ -1,0 +1,1 @@
+"""Notebook-only presentation adapter."""

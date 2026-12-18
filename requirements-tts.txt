@@ -1,0 +1,12 @@
+# Optional TTS stack for CUDA Colab only; not installed by the core launcher.
+# Inspect the preinstalled CUDA-matched torch/torchaudio pair before installing.
+# torch and torchaudio are intentionally inherited from the active Colab runtime.
+parler-tts==0.2.3
+transformers==4.46.1
+sentencepiece==0.2.2
+protobuf==4.25.9
+descript-audio-codec-unofficial==1.0.0
+descript-audiotools-unofficial==0.7.4
+argbind==0.3.9
+randomname==0.2.1
+soundfile==0.14.0
